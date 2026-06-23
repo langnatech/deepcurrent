@@ -1,0 +1,6 @@
+{
+  "name": "Project DeepCurrent",
+  "description": "An AI multi-agent semantic confrontation, contagion simulation, and alignment safety stress testing platform with five live Gemini-driven roles including Sec-X Shadow Node.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
